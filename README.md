@@ -1,4 +1,3 @@
-# README.md - Arcade Forge
 
 # 🕹️ ARCADE FORGE // Offline Procedural Game Compiler
 **Arcade Forge** is a 100% self-contained, single-file HTML5 procedural game generator and retro-hardware workstation. Mix and match gameplay architectures, CRT phosphor palettes, physics mutators, and deterministic seeds to compile and play complete arcade games right in your browser—with zero external dependencies or internet connection required.
